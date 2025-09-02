@@ -1,0 +1,49 @@
+# ## Dependencies ##
+# パッケージマネージャーによってインストールされた依存関係。
+# `pnpm install`などで再生成できるため、リポジトリに含めません。
+/node_modules
+
+# ## Build & Distribution ##
+# Viteのビルドコマンドで生成される本番用のファイル。
+# ソースコードから生成されるため、リポジトリに含めません。
+/dist
+/dist-ssr
+
+# ## Vite ##
+# Viteが内部的に使用するキャッシュディレクトリ。
+/.vite/
+/.vite-ssg-cache/
+
+# ## Logs ##
+# エラーログやデバッグログ。環境によって内容が変わるため除外します。
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ## Environment Variables ##
+# APIキーなどの機密情報を含むファイル。絶対にリポジトリに含めてはいけません。
+.env
+.env.local
+.env.*.local
+
+# ## IDE / Editor Directories ##
+# 各開発者のエディタ設定。プロジェクト共通の設定ではないため除外します。
+# Visual Studio Code
+.vscode/
+# JetBrains IDEs (WebStorm, IntelliJなど)
+.idea/
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ## OS-generated files ##
+# 各OSが自動生成する隠しファイル。プロジェクトとは無関係です。
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+
+# ## Test Runner Files ##
+# テストカバレッジのレポートなど、テスト実行時に生成されるファイル。
+/coverage
